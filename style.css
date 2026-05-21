@@ -1,0 +1,66 @@
+body {
+    background-color: aliceblue;
+    font-family: Arial, sans-serif;
+}
+  
+.calc {
+    border: 2px solid black;
+    width: 240px;
+    margin: 40px auto;
+    padding: 10px;
+    background-color: #f4f4f4;
+    border-radius: 10px;
+}
+  
+.display input {
+    text-align: right;
+    width: 100%;
+    height: 40px;
+    font-size: 18px;
+    padding: 5px;
+    box-sizing: border-box;
+}
+  
+button {
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    margin: 2px 0;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: gray;
+}
+  
+.angka {
+    background-color: black;
+    color: white;
+}
+  
+.operator {
+    background-color: orange;
+    color: white;
+}
+  
+.fungsi {
+    background-color: lightgray;
+}
+
+#on, #off {
+    width: 70px;
+    height: 40px;
+    font-size: 18px;
+    background-color: aquamarine;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#on:hover, #off:hover {
+    background-color: gray;
+}
+
+#off {
+    float: right;
+}
